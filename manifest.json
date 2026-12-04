@@ -7,12 +7,39 @@
   "description": "An independent jones_05 profile with Heard Lately and personal liked songs, albums, playlists and artists stored on this device.",
   "homepage": "https://github.com/jon207070-star/myspoti-jones-05",
   "category": "look",
-  "tags": ["profile", "history", "library", "liked songs", "albums", "playlists", "artists"],
+  "tags": [
+    "profile",
+    "history",
+    "library",
+    "liked songs",
+    "albums",
+    "playlists",
+    "artists"
+  ],
   "actions": [
-    {"name": "playback.events", "why": "Remembers songs played in Myspoti"},
-    {"name": "storage", "why": "Keeps your profile and lists on this device"},
-    {"name": "home.sections", "why": "Shows your profile and Heard Lately on Home"},
-    {"name": "menu.items", "why": "Lets you save songs, albums, playlists and artists"},
-    {"name": "webview.page", "why": "Provides your private Jones 05 library page"}
+    {
+      "name": "playback.events",
+      "why": "Remembers songs played in Myspoti"
+    },
+    {
+      "name": "storage",
+      "why": "Keeps your profile and lists on this device"
+    },
+    {
+      "name": "home.sections",
+      "why": "Shows your profile and Heard Lately on Home"
+    },
+    {
+      "name": "menu.items",
+      "why": "Lets you save songs, albums, playlists and artists"
+    },
+    {
+      "name": "webview.page",
+      "why": "Provides your private Jones 05 library page"
+    },
+    {
+      "name": "notify",
+      "why": "Confirms when you save or clear a list"
+    }
   ]
 }
