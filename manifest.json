@@ -1,0 +1,16 @@
+{
+  "id": "io.github.jon207070_star.jones05",
+  "name": "Jones 05 — Profile & Heard Lately",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": "jones_05",
+  "description": "A personal jones_05 Home profile and an ever-growing, duplicate-free listening history stored on your device.",
+  "homepage": "https://github.com/jon207070-star/myspoti-jones-05",
+  "category": "stats",
+  "tags": ["profile", "history", "home"],
+  "actions": [
+    {"name": "playback.events", "why": "Detects songs as they start playing"},
+    {"name": "storage", "why": "Saves your unique listening history on this device"},
+    {"name": "home.sections", "why": "Displays your profile and listening history on Home"}
+  ]
+}
