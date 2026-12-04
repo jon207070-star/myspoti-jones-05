@@ -1,26 +1,31 @@
-# Jones 05 — Profile & Heard Lately
+# Jones 05 — Profile & Library
 
-A personal Myspoti extension for the `jones_05` profile.
+An independent Myspoti profile for `jones_05`. It does not ask you to sign in to Spotify or connect a Spotify account.
 
 ## Features
 
-- Adds a `jones_05` profile section to the Home screen.
-- Shows a **Heard Lately** list of unique Spotify tracks.
-- When a track is played again, its existing entry moves to the top instead of creating a duplicate.
-- Keeps the history without a fixed 10-track limit.
-- Stores history using Myspoti extension storage on the device.
-- Includes a Clear history action.
+- **Heard Lately:** automatically remembers songs played in Myspoti.
+- **No 10-song cap:** listening history is stored without a fixed 10-item limit. The Home shelf previews up to 50 catalog tracks; the Library page shows the full stored history.
+- **No duplicate plays:** replaying a song moves its existing entry to the top.
+- **Liked Songs:** save tracks from their Myspoti ⋯ menu, or add entries manually.
+- **Albums:** save albums from their Myspoti ⋯ menu, or add entries manually.
+- **Playlists:** save playlists from their Myspoti ⋯ menu, or add entries manually.
+- **Following Artists:** follow artists from their Myspoti ⋯ menu, or add entries manually.
+- **Local storage:** the profile and lists are stored by this extension on this device.
 
-## Install
+## Open your library
 
-Install the extension using the Myspoti extension workflow and this repository:
+In Myspoti, open **Settings → Extensions → Jones 05**, then choose **Open its page**. The Library page has tabs for Liked Songs, Albums, Playlists, Following Artists and Heard Lately.
+
+You can also open a song, album, playlist or artist in Myspoti, tap its **⋯** menu and choose the Jones 05 save/follow action.
+
+## Privacy and limits
+
+- No Spotify account sign-in, Spotify credentials, or external network access are used by this extension.
+- Items added manually are personal list entries. They do not automatically create Spotify playlists or follow artists in another account.
+- The lists are local to this extension on this device. Clearing extension/app data can remove them.
+- Myspoti requires you to approve the new **webview.page** action when updating, because the Library uses the extension's built-in page.
+
+## Repository
 
 https://github.com/jon207070-star/myspoti-jones-05
-
-## Development
-
-This extension follows the Myspoti extension template conventions. Check the current Myspoti extension API documentation and run the template's validation commands before publishing.
-
-## Notes
-
-Listening history is stored locally by the extension. Clearing app data or extension storage may remove it.
